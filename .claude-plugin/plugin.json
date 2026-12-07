@@ -1,0 +1,21 @@
+{
+  "name": "moova",
+  "displayName": "Moova",
+  "version": "1.0.1",
+  "description": "Analyze your Moova shop's customer chats, bookings, and trends, and manage menus, delivery areas, offers, knowledge, and assistant settings with confirmation cards.",
+  "author": {
+    "name": "Moova",
+    "url": "https://withmoova.com"
+  },
+  "homepage": "https://withmoova.com",
+  "privacyPolicyUrl": "https://withmoova.com/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "moova",
+    "customer-chats",
+    "analytics",
+    "bookings",
+    "shop-management"
+  ]
+}

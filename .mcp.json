@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moova": {
+      "type": "http",
+      "url": "https://chatbot.withmoova.com/mcp"
+    }
+  }
+}
